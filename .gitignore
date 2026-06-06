@@ -1,0 +1,23 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Godot export output
+/build/
+/export/
+export_presets.cfg
+
+# Editor / OS noise
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Local-only preview artifacts
+/_preview.png
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# AI assistant context (local only)
+CLAUDE.md

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cemhphxo3cmkh"]
+
+[ext_resource type="Script" uid="uid://don71tl38y57d" path="res://scripts/main_menu.gd" id="1_mainmenu"]
+[ext_resource type="Texture2D" uid="uid://c0coyj1awhs0b" path="res://assets/textures/parchment.png" id="2_parchment"]
+
+[node name="MainMenu" type="Control" unique_id=1497067383]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mainmenu")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=338352016]
+z_index = -2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Parchment" type="TextureRect" parent="." unique_id=691333614]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_parchment")
+expand_mode = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=1461338394]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Column" type="VBoxContainer" parent="Center" unique_id=1621697839]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Center/Column" unique_id=1250659455]
+layout_mode = 2
+theme_type_variation = &"HeroTitle"
+text = "Teste de Sabedoria"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="Center/Column" unique_id=496631175]
+custom_minimum_size = Vector2(0, 34)
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="Center/Column" unique_id=1812283750]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme_type_variation = &"ActionButton"
+text = "Jogar"
+
+[node name="ConfigButton" type="Button" parent="Center/Column" unique_id=1119098446]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme_type_variation = &"ActionButton"
+text = "Configurações"
+
+[node name="QuitButton" type="Button" parent="Center/Column" unique_id=1550955379]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+theme_type_variation = &"ActionButton"
+text = "Sair"

@@ -1,0 +1,239 @@
+[gd_scene format=3 uid="uid://bq0cfg0menu01"]
+
+[ext_resource type="Script" uid="uid://cqu3xld30u77l" path="res://scripts/config.gd" id="1_config"]
+[ext_resource type="Texture2D" uid="uid://c0coyj1awhs0b" path="res://assets/textures/parchment.png" id="2_parchment"]
+
+[node name="Config" type="Control" unique_id=1133316264]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_config")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=1010337579]
+z_index = -2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Parchment" type="TextureRect" parent="." unique_id=316838025]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_parchment")
+expand_mode = 1
+
+[node name="Center" type="CenterContainer" parent="." unique_id=402595587]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="Center" unique_id=2013868350]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Column" type="VBoxContainer" parent="Center/Panel" unique_id=1105646961]
+custom_minimum_size = Vector2(560, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="Center/Panel/Column" unique_id=491455071]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"PanelTitle"
+text = "Configurações"
+horizontal_alignment = 1
+
+[node name="Tabs" type="TabContainer" parent="Center/Panel/Column" unique_id=1415169606]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 300)
+layout_mode = 2
+tab_alignment = 1
+current_tab = 0
+
+[node name="TabAudio" type="MarginContainer" parent="Center/Panel/Column/Tabs" unique_id=1304728504]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+metadata/_tab_index = 0
+
+[node name="ColAudio" type="VBoxContainer" parent="Center/Panel/Column/Tabs/TabAudio" unique_id=1407162360]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="RowMaster" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio" unique_id=752319288]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblMaster" type="Label" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowMaster" unique_id=877644215]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Volume geral"
+vertical_alignment = 1
+
+[node name="SldMaster" type="HSlider" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowMaster" unique_id=438574724]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.01
+
+[node name="RowMusic" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio" unique_id=442646172]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblMusic" type="Label" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowMusic" unique_id=1330530515]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Música"
+vertical_alignment = 1
+
+[node name="SldMusic" type="HSlider" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowMusic" unique_id=2125614746]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.01
+
+[node name="RowNarration" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio" unique_id=2136770860]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblNarration" type="Label" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowNarration" unique_id=269334344]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Narração"
+vertical_alignment = 1
+
+[node name="SldNarration" type="HSlider" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowNarration" unique_id=1678232841]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.01
+
+[node name="RowSfx" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio" unique_id=2095503984]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblSfx" type="Label" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowSfx" unique_id=779181639]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Efeitos sonoros"
+vertical_alignment = 1
+
+[node name="SldSfx" type="HSlider" parent="Center/Panel/Column/Tabs/TabAudio/ColAudio/RowSfx" unique_id=1564545003]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+max_value = 1.0
+step = 0.01
+
+[node name="TabAccess" type="MarginContainer" parent="Center/Panel/Column/Tabs" unique_id=1215404334]
+visible = false
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+metadata/_tab_index = 1
+
+[node name="ColAccess" type="VBoxContainer" parent="Center/Panel/Column/Tabs/TabAccess" unique_id=873369953]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="RowLanguage" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess" unique_id=1155939684]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblLanguage" type="Label" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess/RowLanguage" unique_id=1768813161]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Idioma"
+vertical_alignment = 1
+
+[node name="BtnPT" type="Button" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess/RowLanguage" unique_id=1258681129]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"ActionButton"
+text = "PT"
+
+[node name="BtnEN" type="Button" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess/RowLanguage" unique_id=1099608630]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"ActionButton"
+text = "EN"
+
+[node name="RowUiScale" type="HBoxContainer" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess" unique_id=1872804662]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="LblUiScale" type="Label" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess/RowUiScale" unique_id=282390883]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 0)
+layout_mode = 2
+text = "Tamanho da interface"
+vertical_alignment = 1
+
+[node name="SldUiScale" type="HSlider" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess/RowUiScale" unique_id=2097968395]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 24)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+min_value = 0.8
+max_value = 1.6
+step = 0.05
+value = 1.0
+
+[node name="ChkCaptions" type="CheckButton" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess" unique_id=152125370]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Legendas da narração"
+
+[node name="ChkReduceMotion" type="CheckButton" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess" unique_id=1130140596]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Reduzir animações"
+
+[node name="ChkHighContrast" type="CheckButton" parent="Center/Panel/Column/Tabs/TabAccess/ColAccess" unique_id=561440471]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Alto contraste"
+
+[node name="BackButton" type="Button" parent="Center/Panel/Column" unique_id=472725631]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+theme_type_variation = &"ActionButton"
+text = "Voltar"
